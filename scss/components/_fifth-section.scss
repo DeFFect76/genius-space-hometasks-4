@@ -1,0 +1,98 @@
+.fifth-section {
+  display: flex;
+  margin-bottom: 96px;
+  @media screen and (max-width: 1280px) {
+    margin-bottom: 0;
+  }
+  &__fifth-title {
+    color: var(--color-dark);
+    text-align: center;
+    font-family: 'play', sans-serif;
+    font-weight: 700;
+    font-size: 64px;
+    margin-top: 96px;
+    @media screen and (max-width: 1280px) {
+      font-family: 'Roboto', sans-serif;
+      font-weight: 500;
+      font-size: 32px;
+      margin-top: 40px;
+      margin-bottom: 24px;
+    }
+  }
+  &__form {
+    display: flex;
+    flex-direction: column;
+    padding: 48px 56px;
+    @media screen and (max-width: 1280px) {
+      padding: 42px 24px;
+    }
+  }
+  &__fifth-title .accent {
+    color: var(--color-blue);
+  }
+  &__imframe-form {
+    justify-content: center;
+    display: flex;
+    gap: 32px;
+    @media screen and (max-width: 1280px) {
+      align-items: center;
+      flex-direction: column-reverse;
+      gap: 24px;
+    }
+  }
+  &__imframe {
+    width: 605px;
+    height: 481px;
+    border-radius: 32px;
+    @media screen and (max-width: 1280px) {
+      width: 100vw;
+      margin-left: calc(0% - 0vw);
+      height: 232px;
+      border-radius: 0%;
+    }
+  }
+
+  &__finish {
+    color: var(--color-white);
+    font-weight: 600;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 32px;
+    font-size: 22px;
+    @media screen and (max-width: 1280px) {
+      margin-bottom: 24px;
+    }
+  }
+  &__finish .accent {
+    color: var(--color-blue);
+  }
+
+  &__rectangle {
+    display: block;
+    background-color: var(--color-dark);
+    width: 423px;
+    height: 482px;
+    border-radius: 6%;
+    @media screen and (max-width: 1280px) {
+      width: 320px;
+      height: 434px;
+    }
+    @media screen and (max-width: 360px) {
+      margin: 0 20px;
+    }
+  }
+  &__politic {
+    margin: 8px 0;
+    color: var(--color-grey);
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: center;
+  }
+  &__pol-accent {
+    color: var(--color-grey);
+  }
+}
+.deffend {
+  color: var(--color-grey);
+  font-size: 13px;
+}

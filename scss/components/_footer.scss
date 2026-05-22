@@ -1,0 +1,126 @@
+.footer1 {
+  background-color: var(--color-dark);
+  position: relative;
+
+  &__section-footer {
+    justify-content: space-between;
+    padding-top: 56px;
+    padding-bottom: 56px;
+    display: flex;
+    @media screen and (max-width: 1280px) {
+      gap: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 32px 91px;
+      text-align: center;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: normal;
+    }
+  }
+  &__logo {
+    height: 30px;
+    width: 57px;
+    @media screen and (max-width: 1280px) {
+      margin-bottom: 42px;
+    }
+  }
+  &__last-li {
+    margin-bottom: 16px;
+  }
+  &__last-li-accent {
+    margin-bottom: 42px;
+    @media screen and (max-width: 1280px) {
+      margin-bottom: 16px;
+    }
+  }
+  &__contacts {
+    @media screen and (max-width: 1280px) {
+      display: none;
+    }
+  }
+  &__last {
+    margin-top: 16px;
+    color: var(--color-grey);
+    font-size: 13px;
+    margin-bottom: 0px;
+    @media screen and (max-width: 1280px) {
+      margin-top: 8px;
+    }
+  }
+  &__footer-icons {
+    margin-top: 16px;
+    display: flex;
+    gap: 29px;
+    @media screen and (max-width: 1280px) {
+      display: none;
+    }
+  }
+  &__footer-icons1 {
+    fill: var(--color-white);
+    transition: fill 0.3s;
+  }
+  &__footer-icons1:hover {
+    fill: var(--color-blue);
+  }
+  &__footer-icons2 {
+    fill: var(--color-white);
+    transition: fill 0.3s;
+  }
+  &__footer-icons2:hover {
+    fill: var(--color-blue);
+  }
+  &__footer-icons3 {
+    fill: var(--color-white);
+    transition: fill 0.3s;
+  }
+  &__footer-icons3:hover {
+    fill: var(--color-blue);
+  }
+  &__1footer-icons {
+    display: flex;
+    margin-bottom: 8px;
+    gap: 28px;
+    margin-top: 16px;
+    @media screen and (min-width: 1280px) {
+      display: none;
+    }
+  }
+  &__1footer-icons1 {
+    fill: var(--color-white);
+    transition: fill 0.3s;
+  }
+  &__1footer-icons1:hover {
+    fill: var(--color-blue);
+  }
+  &__1footer-icons2 {
+    fill: var(--color-white);
+    transition: fill 0.3s;
+  }
+  &__1footer-icons2:hover {
+    fill: var(--color-blue);
+  }
+  &__1footer-icons3 {
+    fill: var(--color-white);
+    transition: fill 0.3s;
+  }
+  &__1footer-icons3:hover {
+    fill: var(--color-blue);
+  }
+}
+.footer1::after {
+  content: '';
+  background-image: url(../images/pexels-photo-8101532-PhotoRoom\ 1.png);
+  position: absolute;
+  height: 110px;
+  width: 182px;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  bottom: 0;
+  right: 0;
+  @media screen and (max-width: 1280px) {
+    display: none;
+  }
+}

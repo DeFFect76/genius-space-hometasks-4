@@ -1,0 +1,97 @@
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 5;
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-white);
+  transform: translatex(100%);
+  transition: transform 0.3s;
+  @media screen and (min-width: 1281px) {
+    display: none;
+  }
+  @media screen and (max-width: 1281px) {
+    width: 1281px;
+  }
+  @media screen and (max-width: 768px) {
+    width: 768px;
+  }
+  @media screen and (max-width: 360px) {
+    width: 360px;
+  }
+
+  &.is-open {
+    transform: translatex(0);
+    display: flex;
+  }
+  &__nav {
+    gap: 16px;
+    position: relative;
+    top: 78px;
+    left: 20px;
+  }
+  &__image-top {
+    position: absolute;
+    top: 16px;
+    left: 20px;
+    width: 57px;
+    height: 30px;
+    fill: var(--color-blue);
+  }
+  &__icons {
+    display: flex;
+    padding-top: 16px;
+    gap: 24px;
+  }
+  &__icons1 {
+    fill: var(--color-dark);
+    transition: fill 0.3s;
+  }
+
+  &__icons1:hover {
+    fill: var(--color-blue);
+  }
+
+  &__icons2 {
+    fill: var(--color-dark);
+    transition: fill 0.3s;
+  }
+
+  &__icons2:hover {
+    fill: var(--color-blue);
+  }
+
+  &__icons3 {
+    fill: var(--color-dark);
+    transition: fill 0.3s;
+  }
+
+  &__icons3:hover {
+    fill: var(--color-blue);
+  }
+  &__ul {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: center;
+    gap: 16px;
+  }
+}
+.menu-btn-close {
+  position: absolute;
+  top: 22px;
+  right: 23px;
+  display: flex;
+  background: transparent;
+  border-color: transparent;
+  fill: #011c44;
+  margin: 0;
+  padding: 0;
+  width: 20px;
+  height: 20px;
+  border: none;
+  justify-content: center;
+  align-items: center;
+}

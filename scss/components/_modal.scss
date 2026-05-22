@@ -1,0 +1,220 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 310px;
+  @media screen and (max-width: 768px) {
+    width: 241px;
+  }
+}
+.finish {
+  color: var(--color-white);
+  font-weight: 600;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 32px;
+  font-size: 22px;
+  @media screen and (max-width: 1280px) {
+    margin-bottom: 24px;
+  }
+}
+.politic {
+  color: var(--color-grey);
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
+.modal-politic {
+  margin: 8px 0;
+  color: var(--color-grey);
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
+.pol-accent {
+  color: var(--color-grey);
+}
+.finish .accent {
+  color: var(--color-blue);
+}
+.form-modal {
+  align-items: center;
+  flex-direction: column;
+  display: flex;
+  margin-top: 40px;
+}
+.form-field {
+  @media screen and (max-width: 1280px) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.form-input {
+  background-color: transparent;
+  width: 310px;
+  height: 52px;
+  border-radius: 32px;
+  border: 3px solid #747272;
+  margin-bottom: 16px;
+  color: #ffffff;
+  padding: 18px 33px;
+  line-height: 1.7px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  @media screen and (max-width: 1280px) {
+    width: 241px;
+    height: 46px;
+  }
+}
+.form-input {
+  background-color: transparent;
+  width: 310px;
+  height: 52px;
+  border-radius: 32px;
+  border: 3px solid #747272;
+  margin-bottom: 16px;
+  color: #ffffff;
+  padding: 18px 33px;
+  line-height: 1.7px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  @media screen and (max-width: 1280px) {
+    width: 241px;
+    height: 46px;
+  }
+}
+.form-input:hover {
+  outline: none;
+  background-color: #747272;
+}
+.form-input:focus {
+  outline: none;
+  background-color: #747272;
+}
+.form-input::placeholder {
+  color: var(--color-white);
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 1.7px;
+}
+.modal-form-input {
+  background-color: transparent;
+  width: 310px;
+  height: 52px;
+  border-radius: 32px;
+  border: 3px solid #747272;
+  margin-bottom: 24px;
+  color: #ffffff;
+  padding: 18px 33px;
+  line-height: 1.7px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  @media screen and (max-width: 768px) {
+    margin-bottom: 16px;
+    width: 241px;
+    height: 46px;
+  }
+}
+.modal-form-input:hover {
+  outline: none;
+  background-color: #747272;
+}
+.modal-form-input:focus {
+  outline: none;
+  background-color: #747272;
+}
+.modal-form-input::placeholder {
+  color: var(--color-white);
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 1.7px;
+}
+.backdrop {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #011e4a66;
+  padding: 20px 0;
+  transition: opacity 1s;
+}
+.backdrop.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  display: none;
+}
+.modal-finish {
+  color: var(--color-white);
+  font-weight: 600;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 32px;
+  font-size: 22px;
+  @media screen and (max-width: 768px) {
+    margin-bottom: 24px;
+  }
+}
+.modal-finish .accent {
+  color: var(--color-blue);
+}
+.modal {
+  margin: 8px;
+  position: relative;
+  width: 100%;
+  max-width: 723px;
+  background-color: var(--color-dark);
+  border-radius: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 42px 144px;
+  @media screen and (max-width: 768px) {
+    padding: 42px 24px;
+  }
+}
+.backdrop.is-hidden {
+  display: none;
+}
+.modal-btn-close {
+  display: flex;
+  background: transparent;
+  border-color: transparent;
+  margin: 0;
+  padding: 0;
+  border: none;
+  justify-content: center;
+  align-items: center;
+  top: 42px;
+  right: 42px;
+  position: absolute;
+  @media screen and (max-width: 768px) {
+    top: 20px;
+    right: 20px;
+  }
+}
+.modal-btn-close:hover {
+  cursor: pointer;
+}
+.modal-header {
+  color: var(--color-white);
+  font-family: 'Play', sans-serif;
+  font-size: 64px;
+  font-weight: 800;
+  display: block;
+  margin: 0;
+  text-align: center;
+  @media screen and (max-width: 768px) {
+    font-weight: 600;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 50px;
+  }
+}
